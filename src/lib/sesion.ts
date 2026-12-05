@@ -10,7 +10,7 @@ export async function getUsuarioActual() {
 
   const { data } = await supabase
     .from("usuarios")
-    .select("id, nombre")
+    .select("id, nombre, votacion_cerrada_en")
     .eq("id", id)
     .maybeSingle();
 
