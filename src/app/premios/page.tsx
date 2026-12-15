@@ -5,9 +5,9 @@ import { supabase } from "@/lib/supabase";
 
 // ✏️ Aquí escribes tus textos. Cada elemento es un párrafo.
 const PARRAFOS = [
-  "Escribe aquí el primer párrafo.",
-  "Escribe aquí el segundo párrafo.",
-  "Escribe aquí el tercer párrafo.",
+  "Esta es la página para la votación de los premios de 2027.",
+  "En cada premio votarás un TOP 3 para ese premio. El primero suma 3 puntos, el segundo 2 y el tercero 1.",
+  "El 1 de Enero de 2027, a la 1:00 am, se publican los resultados.",
 ];
 
 export default async function Premios() {
